@@ -4,7 +4,7 @@
 - Run: `rails db:migrate`, `rails db:seed`
 
 ## TODO after each year
-- dump db from render.com `pg_dump RENDER_COM_EXTERNAL_DB_URL > db/render_db_dump`
+- dump db from render.com `/opt/homebrew/opt/postgresql@18/bin/pg_dump postgresql://delicjusz_remanent_be_qq54_user:5WuFXFbiJ0Cae8k788uSjw0UxY8l0fDB@dpg-d58hocu6k2gs73dkm0g0-a.frankfurt-postgres.render.com/delicjusz_remanent_be_qq53 > db/render_db_dump`
 - Save it on a new branch `render_db_dump_YEAR`
 - Check for new `products` and add them to the seeds.
 ```
